@@ -4,7 +4,7 @@
     ./hardware.nix
 
     ./disko.nix
-    # ./gaming.nix
+    ./gaming.nix
     # ./gnome-desktop.nix
     # ./nix-remote-builder.nix
     ./server-tank-nfs.nix

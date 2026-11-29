@@ -1,3 +1,4 @@
+{ pkgs, ... }:
 {
   # Enable the xone driver for Xbox controllers
   hardware.xone.enable = true;
@@ -11,4 +12,11 @@
     # Open ports in the firewall for Source Dedicated Server
     dedicatedServer.openFirewall = true;
   };
+
+  environment.systemPackages = with pkgs; [
+    mumble
+
+    # Minecraft launcher (handles Microsoft login, Java versions, and mods)
+    prismlauncher
+  ];
 }
