@@ -15,6 +15,7 @@
 
   environment.systemPackages = with pkgs; [
     mumble
+    teamspeak6-client
 
     # Minecraft launcher (handles Microsoft login, Java versions, and mods)
     prismlauncher
