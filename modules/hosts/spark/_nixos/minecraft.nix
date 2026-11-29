@@ -30,6 +30,8 @@ in
         difficulty = "normal";
         # TODO: set `white-list = true;` and fill `whitelist` below.
         white-list = false;
+
+        online-mode = false;
       };
 
       # whitelist = {
