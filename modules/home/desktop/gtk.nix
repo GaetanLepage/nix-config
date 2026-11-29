@@ -20,6 +20,9 @@
           ;
       };
 
+      # Advertise dark mode to apps (via xdg-desktop-portal's org.freedesktop.appearance)
+      dconf.settings."org/gnome/desktop/interface".color-scheme = "prefer-dark";
+
       # Prevents GTK from saving "recently accessed files"
       xdg.dataFile."recently-used.xbel" = {
         force = true;

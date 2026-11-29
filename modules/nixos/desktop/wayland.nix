@@ -25,6 +25,9 @@
 
       environment.sessionVariables.NIXOS_OZONE_WL = "1";
 
+      # Required for xdg-desktop-portal-gtk to expose the color-scheme preference
+      programs.dconf.enable = true;
+
       xdg.portal = {
         enable = true;
         extraPortals = with pkgs; [
