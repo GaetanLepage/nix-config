@@ -32,7 +32,7 @@ in
         white-list = true;
         enforce-whitelist = true;
 
-        online-mode = false;
+        # online-mode = false;
       };
 
       whitelist = {
