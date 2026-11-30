@@ -113,6 +113,7 @@
                   jellyfin = "vps";
                   llm = "vps";
                   meet = "vps";
+                  minecraft = "paris";
                   mumble = "vps";
                   notes = "vps";
                   onlyoffice = "tank";
