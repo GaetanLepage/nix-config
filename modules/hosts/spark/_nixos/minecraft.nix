@@ -29,14 +29,15 @@ in
         motd = "spark";
         difficulty = "normal";
         # TODO: set `white-list = true;` and fill `whitelist` below.
-        white-list = false;
+        white-list = true;
+        enforce-whitelist = true;
 
         online-mode = false;
       };
 
-      # whitelist = {
-      #   <player-name> = "<uuid>";
-      # };
+      whitelist = {
+        "FactorielLK" = "7f82f89e-8b89-4a47-9d24-e28ffb2d2974";
+      };
     };
   };
 
