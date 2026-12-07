@@ -31,8 +31,6 @@ in
     adguardhome = {
       enable = true;
 
-      inherit port;
-
       settings = {
         users = [
           {
@@ -43,7 +41,10 @@ in
           }
         ];
 
-        http.session_ttl = "720h";
+        http = {
+          address = "0.0.0.0:${toString port}";
+          session_ttl = "720h";
+        };
 
         dns = {
           bind_hosts = [ "0.0.0.0" ];

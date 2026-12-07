@@ -4,7 +4,7 @@ let
 in
 {
   imports = [
-    inputs.simple-nixos-mailserver.nixosModule
+    inputs.simple-nixos-mailserver.nixosModules.default
   ];
 
   services = {
@@ -43,14 +43,14 @@ in
       base_domain
     ];
 
-    # Clashes with Adguard
-    localDnsResolver = false;
+    # The mailserver requires a caching, recursive and DNSSEC-validating resolver.
+    # The local one clashes with AdGuard Home, which is not a validating resolver.
+    # TODO: run a validating resolver (e.g. unbound on a non-53 port) and point the mail stack to it
+    assertions.dnsResolver = false;
 
     # Reference the existing ACME configuration created by nginx
     x509.useACMEHost = config.mailserver.fqdn;
 
     accounts = import ./accounts.nix;
-
-    backup.enable = true;
   };
 }

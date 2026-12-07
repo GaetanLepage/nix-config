@@ -27,7 +27,7 @@
   # permittedInsecurePackages is not correctly merged, so it needs to be defined at a unique place
   nixpkgs.config.permittedInsecurePackages = [
     # Jitsi
-    "jitsi-meet-1.0.8792"
+    "jitsi-meet-1.0.9365"
 
     # Vikunja
     # 2026-06-28: pnpm is marked as insecure

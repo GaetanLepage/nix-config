@@ -6,11 +6,6 @@
       owner = "nextcloud";
       group = "nextcloud";
     };
-    nextcloud-adminpass-file = {
-      rekeyFile = ./nextcloud-adminpass-file.age;
-      owner = "nextcloud";
-      group = "nextcloud";
-    };
   };
 
   users.groups.nextcloud.members = [
@@ -46,11 +41,6 @@
     phpOptions."opcache.interned_strings_buffer" = 32;
 
     secretFile = config.age.secrets.nextcloud-secret-file.path;
-
-    config = {
-      adminpassFile = config.age.secrets.nextcloud-adminpass-file.path;
-      adminuser = "glepage";
-    };
 
     settings = {
       trusted_proxies = [
