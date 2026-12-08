@@ -21,9 +21,25 @@ in
       allowedTCPPorts = [ 53 ];
       allowedUDPPorts = [ 53 ];
     };
+
+    # The host itself must only use the local validating resolver (unbound).
+    # Do not let NetworkManager add the (non-validating) DHCP-provided resolvers to resolv.conf.
+    networkmanager.dns = "none";
+  };
+
+  # AdGuard Home binds to the WireGuard address, which only exists once wg0 is up.
+  systemd.services.adguardhome = {
+    wants = [ "wireguard-wg0.service" ];
+    after = [ "wireguard-wg0.service" ];
   };
 
   services = {
+    # Local recursive, caching, DNSSEC-validating resolver for the host itself.
+    # Required by nixos-mailserver (DANE for outgoing SMTP) and benefits rspamd (DNSBL lookups).
+    # Listens on 127.0.0.1:53 and [::1]:53 only (NixOS defaults), and `resolveLocalQueries`
+    # (default) makes it the system resolver.
+    unbound.enable = true;
+
     caddy.reverseProxies.${hostname} = {
       inherit port;
       vpn = true;
@@ -48,7 +64,8 @@ in
         };
 
         dns = {
-          bind_hosts = [ "0.0.0.0" ];
+          # Only listen on the WireGuard interface: loopback port 53 is used by unbound.
+          bind_hosts = [ "10.10.10.1" ];
 
           bootstrap_dns = [ "9.9.9.9" ];
         };
