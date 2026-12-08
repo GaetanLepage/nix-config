@@ -5,7 +5,7 @@
       # PROPRIERARY DRIVER #######################################################################
       nixpkgs.config.cudaSupport = true;
       services.xserver.videoDrivers = [ "nvidia" ];
-      environment.systemPackages = [ pkgs.nvtopPackages.nvidia ];
+      environment.systemPackages = [ pkgs.nvtop ];
       programs.sway.package = pkgs.sway.override { extraOptions = [ "--unsupported-gpu" ]; };
       ############################################################################################
 
