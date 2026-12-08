@@ -809,6 +809,7 @@
         "nixpkgs-stable": "nixpkgs-stable",
         "nixvim": "nixvim",
         "simple-nixos-mailserver": "simple-nixos-mailserver",
+        "sparkles": "sparkles",
         "treefmt-nix": "treefmt-nix_4"
       }
     },
@@ -834,6 +835,29 @@
         "ref": "nixos-26.11",
         "type": "git",
         "url": "https://gitlab.com/simple-nixos-mailserver/nixos-mailserver.git"
+      }
+    },
+    "sparkles": {
+      "inputs": {
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796743172,
+        "narHash": "sha256-PaTCl2lavalJxl4RdOt2IljBogB040wUR+/7smr4BKU=",
+        "owner": "devteapot",
+        "repo": "Sparkles",
+        "rev": "8d257eb470c5427e1144e575c6fe2e8fc68da907",
+        "type": "github"
+      },
+      "original": {
+        "owner": "devteapot",
+        "repo": "Sparkles",
+        "type": "github"
       }
     },
     "stable": {

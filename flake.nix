@@ -95,6 +95,14 @@
         disko.follows = "disko";
       };
     };
+
+    sparkles = {
+      url = "github:devteapot/Sparkles";
+      inputs = {
+        flake-parts.follows = "flake-parts";
+        nixpkgs.follows = "nixpkgs";
+      };
+    };
   };
 
   outputs =

@@ -118,6 +118,7 @@
                   notes = "vps";
                   onlyoffice = "tank";
                   photos = "tank";
+                  sparkles = "vps";
                   vpn = "vps";
                   webmail = "vps";
                 };

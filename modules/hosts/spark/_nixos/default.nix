@@ -9,6 +9,7 @@
     ./networking.nix
     ./nix-remote-builder.nix
     ./spark.nix
+    ./sparkles.nix
   ];
 
   age.rekey.hostPubkey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIN2Q4+N0omMprcAElB7JtvKiqw+sUDkJwkdawhXVtVwm";

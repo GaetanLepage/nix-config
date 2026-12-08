@@ -8,6 +8,7 @@ in
     hosts = {
       "10.10.10.1" = [
         hostname
+        "sparkles.glepage.com"
       ];
       "10.10.10.8" = [
         "deluge.glepage.com"

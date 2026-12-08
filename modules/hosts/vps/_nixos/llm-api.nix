@@ -14,4 +14,13 @@
         respond 404
     }
   '';
+
+  # OpenAI-compatible endpoint for sparkles_server on spark, see
+  # `modules/hosts/spark/_nixos/sparkles.nix`.
+  # VPN-only: sparkles_server has no authentication.
+  services.caddy.reverseProxies."sparkles.glepage.com" = {
+    localIp = "10.10.10.9";
+    port = 8000;
+    vpn = true;
+  };
 }
