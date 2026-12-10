@@ -54,7 +54,9 @@
       # Allows to send emails
       mail_smtpmode = "smtp";
       mail_smtphost = "mail.glepage.com";
-      mail_smtpport = 587; # STARTTLS
+      # Submission on port 587 (STARTTLS) is disabled on the mail server: use implicit TLS.
+      mail_smtpport = 465;
+      mail_smtpsecure = "ssl";
       mail_smtpauth = true;
       mail_smtpname = "nextcloud@glepage.com";
       # mail_smtppassword is in the `cfg.secretFile`
