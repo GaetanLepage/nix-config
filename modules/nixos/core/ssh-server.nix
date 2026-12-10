@@ -5,7 +5,11 @@
       services.openssh = {
         enable = true;
 
-        settings.PasswordAuthentication = false;
+        settings = {
+          PasswordAuthentication = false;
+          # Keyboard-interactive goes through PAM and would still accept the user's password.
+          KbdInteractiveAuthentication = false;
+        };
       };
 
       users.users =
