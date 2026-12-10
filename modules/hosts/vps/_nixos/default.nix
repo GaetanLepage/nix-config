@@ -12,6 +12,7 @@
     ./llm-api.nix
     ./microbin
     ./mumble.nix
+    ./networking.nix
     ./open-webui.nix
     ./vaultwarden
     ./vikunja.nix
