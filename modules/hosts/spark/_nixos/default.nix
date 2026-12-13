@@ -5,7 +5,6 @@
     ./disko.nix
     ./hardware.nix
     ./llama-cpp.nix
-    ./minecraft.nix
     ./networking.nix
     ./nix-remote-builder.nix
     ./spark.nix
