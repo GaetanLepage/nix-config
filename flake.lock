@@ -160,11 +160,11 @@
         "pre-commit-hooks": "pre-commit-hooks_2"
       },
       "locked": {
-        "lastModified": 1796591727,
-        "narHash": "sha256-xAAOQjTS6Qwzbrb3RYxomix/FnE8D/na8lcjk9ad3wI=",
+        "lastModified": 1797155914,
+        "narHash": "sha256-akX77FeZSY+8TgknUhe85E4I4iMboRUS1tpR+xZR56w=",
         "owner": "graham33",
         "repo": "nixos-dgx-spark",
-        "rev": "0ed360c42f27963b3fad8dfa7621b421a8f6e2a5",
+        "rev": "0dae5bea6d9e920d67f5c1d332bb56f3fffc194b",
         "type": "github"
       },
       "original": {
@@ -510,11 +510,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797038586,
-        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
+        "lastModified": 1797138132,
+        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
+        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
         "type": "github"
       },
       "original": {
@@ -566,11 +566,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796554698,
-        "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
+        "lastModified": 1797180189,
+        "narHash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY=",
         "owner": "nix-community",
         "repo": "nix-index-database",
-        "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
+        "rev": "994c41041a6b4f1e58d01fe07f69a881553678e7",
         "type": "github"
       },
       "original": {
@@ -588,11 +588,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1797085842,
-        "narHash": "sha256-xUxuiKxhBLD6m3G5U16rNjyWm0FUcq23cB2FYwXwhO0=",
+        "lastModified": 1797166764,
+        "narHash": "sha256-0aHsI/PYo6FYbxOTLnQo1D4IP6VexYAMXT8Jwk2AK3s=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "5c7979ce3338811a7ddbb502bac404da83d1db78",
+        "rev": "240e0ff4dbdd8f4ad07b24b1e48e6779fafb1aea",
         "type": "github"
       },
       "original": {
@@ -663,11 +663,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1797058988,
-        "narHash": "sha256-s/uKodYB8EkgV3R+4X59h8psTuSgYJICBIKoSqgtJ7k=",
+        "lastModified": 1797145066,
+        "narHash": "sha256-1lXcGGde9zT+xpOGsUj1KjQbAMfb7W8/4tco691rcQA=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "4af3e4de5036a74747709c0fe3fd20b5a202faf6",
+        "rev": "40b095a7ab30a5591ca366380464ce81335d14d5",
         "type": "github"
       },
       "original": {
@@ -823,11 +823,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797001910,
-        "narHash": "sha256-cgRYXNDA2THJrA7BbWvmc9FZVzeilqc6xtbMD3vv0q0=",
+        "lastModified": 1797123980,
+        "narHash": "sha256-y7RI2HGko8ykQaJ/Fi4Mq0oFmgjFhCu/3RrwWyIUM/0=",
         "ref": "nixos-26.11",
-        "rev": "57c536be5afcbe53ea336fa203463651240c907f",
-        "revCount": 1108,
+        "rev": "b86349fe9babda604d8ec28b411bd0f647d65a57",
+        "revCount": 1113,
         "type": "git",
         "url": "https://gitlab.com/simple-nixos-mailserver/nixos-mailserver.git"
       },
