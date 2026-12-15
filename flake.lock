@@ -90,11 +90,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796925338,
-        "narHash": "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=",
+        "lastModified": 1797272072,
+        "narHash": "sha256-KFW8PbTm27l0LlIF98I5TprjrFcnWW5trr3DjbMG04U=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a",
+        "rev": "0dda8bf218e333833cb7490fab343f86c5e26237",
         "type": "github"
       },
       "original": {
@@ -160,11 +160,11 @@
         "pre-commit-hooks": "pre-commit-hooks_2"
       },
       "locked": {
-        "lastModified": 1797155914,
-        "narHash": "sha256-akX77FeZSY+8TgknUhe85E4I4iMboRUS1tpR+xZR56w=",
+        "lastModified": 1797194119,
+        "narHash": "sha256-ZuecNYPDzMRM+Vu9ci4MP9qREjevtaHkrkRK378h+KU=",
         "owner": "graham33",
         "repo": "nixos-dgx-spark",
-        "rev": "0dae5bea6d9e920d67f5c1d332bb56f3fffc194b",
+        "rev": "524d240f9c3383230f868e00e2007bfcd7729dc4",
         "type": "github"
       },
       "original": {
@@ -180,11 +180,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796912355,
-        "narHash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs=",
+        "lastModified": 1797255597,
+        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
+        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
         "type": "github"
       },
       "original": {
@@ -217,11 +217,11 @@
     "enable-container-tests": {
       "locked": {
         "dir": "flags/container-tests/disabled",
-        "lastModified": 1796445475,
-        "narHash": "sha256-yuHud8g1GVXASWf6cpBAplt65oHSXBm0uuNLGRnIrhQ=",
+        "lastModified": 1797128216,
+        "narHash": "sha256-qceDQ59X3QwJp7msnLFz0vOhrd5JLYu9gF4JrGqKZ8I=",
         "owner": "nixified-ai",
         "repo": "flake",
-        "rev": "4ff9c961f267002b7dd3994d8cf82ddc74328444",
+        "rev": "3519cb5287323e609bbccb557eb0788656eecaab",
         "type": "github"
       },
       "original": {
@@ -494,11 +494,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797138132,
-        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "lastModified": 1797372053,
+        "narHash": "sha256-SnH10KmTFiuQ/Tih/PLlodIQgxmX3IPPQ4m3S61WWPA=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "rev": "14c7e02fed7854dc7b5deb2c146e0baa529cbc77",
         "type": "github"
       },
       "original": {
@@ -575,11 +575,11 @@
         "treefmt-nix": "treefmt-nix_2"
       },
       "locked": {
-        "lastModified": 1796445475,
-        "narHash": "sha256-yuHud8g1GVXASWf6cpBAplt65oHSXBm0uuNLGRnIrhQ=",
+        "lastModified": 1797128216,
+        "narHash": "sha256-qceDQ59X3QwJp7msnLFz0vOhrd5JLYu9gF4JrGqKZ8I=",
         "owner": "nixified-ai",
         "repo": "flake",
-        "rev": "4ff9c961f267002b7dd3994d8cf82ddc74328444",
+        "rev": "3519cb5287323e609bbccb557eb0788656eecaab",
         "type": "github"
       },
       "original": {
@@ -625,11 +625,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1797145066,
-        "narHash": "sha256-1lXcGGde9zT+xpOGsUj1KjQbAMfb7W8/4tco691rcQA=",
+        "lastModified": 1797363296,
+        "narHash": "sha256-vSpKD+KkIPM59TwzrILomBQNYdIWfRD7hi+222dHRD4=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "40b095a7ab30a5591ca366380464ce81335d14d5",
+        "rev": "1df6b25ae08cb8b1072e3e413c87f2ff8f35a7bc",
         "type": "github"
       },
       "original": {
@@ -670,11 +670,11 @@
     },
     "nixpkgs_4": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797189117,
+        "narHash": "sha256-vrZ57D6py3H5lm1PIVOoIsn2MKetRMkXCz/YKuyb19A=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "39b5f66b5e5b20ccd09f8bb68dfb44126068fe94",
         "type": "github"
       },
       "original": {
@@ -738,11 +738,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795742716,
-        "narHash": "sha256-ddfB/7u6gJk6VjxNOZit/MZssPhnFzC8BI5lfp6TuIk=",
+        "lastModified": 1796777749,
+        "narHash": "sha256-qcyNjaO/v0malsq7dh6Q8xyRVg1Q5GuRKPokD8iQVCM=",
         "owner": "cachix",
         "repo": "pre-commit-hooks.nix",
-        "rev": "26f3f17f0d64137a569aa30ad953a59ab6662be2",
+        "rev": "98ad280009bf252197b1ea9f47830b1792c48659",
         "type": "github"
       },
       "original": {
@@ -784,11 +784,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797123980,
-        "narHash": "sha256-y7RI2HGko8ykQaJ/Fi4Mq0oFmgjFhCu/3RrwWyIUM/0=",
+        "lastModified": 1797329572,
+        "narHash": "sha256-jdTfZKcLgeGhP8NrWz967x0cJQwiHUkpcLQPB7lY/rY=",
         "ref": "nixos-26.11",
-        "rev": "b86349fe9babda604d8ec28b411bd0f647d65a57",
-        "revCount": 1113,
+        "rev": "e4ab306dd8e26b61918229b21b451249f4776227",
+        "revCount": 1116,
         "type": "git",
         "url": "https://gitlab.com/simple-nixos-mailserver/nixos-mailserver.git"
       },
