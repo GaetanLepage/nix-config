@@ -7,6 +7,7 @@
     ./llama-cpp.nix
     ./networking.nix
     ./nix-remote-builder.nix
+    ./seedstral-reporter.nix
     ./spark.nix
     ./sparkles.nix
     ./transmission.nix

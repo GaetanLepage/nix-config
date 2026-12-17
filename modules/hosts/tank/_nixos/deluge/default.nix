@@ -7,6 +7,8 @@ let
   seedingPort = 6881;
 in
 {
+  imports = [ ./seedstral-reporter.nix ];
+
   age.secrets.deluge_auth_file = {
     rekeyFile = ./deluge-auth-file.age;
     owner = config.services.deluge.user;
