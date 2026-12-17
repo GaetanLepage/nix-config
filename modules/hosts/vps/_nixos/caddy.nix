@@ -21,6 +21,11 @@ in
         localIp = "10.10.10.8";
         port = 8096;
       };
+      # Transmission web UI on spark, password-protected.
+      "transmission.${domain_name}" = {
+        localIp = "10.10.10.9";
+        port = 9091;
+      };
       "bbox.${domain_name}" = {
         localIp = "feroe.${domain_name}";
         tlsInsecureSkipVerify = true;
