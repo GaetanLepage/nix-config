@@ -4,10 +4,7 @@
   ...
 }:
 let
-  seedingPorts = [
-    16881
-    6881
-  ];
+  seedingPort = 6881;
 in
 {
   age.secrets.deluge_auth_file = {
@@ -21,8 +18,8 @@ in
   ];
 
   networking.firewall = {
-    allowedTCPPorts = seedingPorts;
-    allowedUDPPorts = seedingPorts;
+    allowedTCPPorts = [ seedingPort ];
+    allowedUDPPorts = [ seedingPort ];
   };
 
   services = {
@@ -44,9 +41,13 @@ in
         max_active_downloading = 20;
         max_active_limit = 200;
 
-        # random_port = false;
-        listen_random_port = false;
-        listen_ports = seedingPorts;
+        # Use a fixed port (forwarded on the router) instead of a random one.
+        # `listen_ports` is a [from, to] range.
+        random_port = false;
+        listen_ports = [
+          seedingPort
+          seedingPort
+        ];
         max_active_seeding = 200;
         max_upload_slots_global = 200;
 
