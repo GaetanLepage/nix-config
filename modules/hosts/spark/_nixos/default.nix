@@ -5,6 +5,7 @@
     ./disko.nix
     ./hardware.nix
     ./llama-cpp.nix
+    ./nemochonk.nix
     ./networking.nix
     ./nix-remote-builder.nix
     ./seedstral-reporter.nix

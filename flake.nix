@@ -91,6 +91,12 @@
       };
     };
 
+    nemochonk = {
+      url = "github:GaetanLepage/nemochonk.nix";
+      # No `nixpkgs.follows`: its CUDA torch and vLLM take hours to build, so keep the
+      # nixpkgs they were built against.
+    };
+
     sparkles = {
       url = "github:devteapot/Sparkles";
       inputs = {
