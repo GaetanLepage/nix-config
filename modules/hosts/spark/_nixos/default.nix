@@ -9,7 +9,7 @@
     ./nix-remote-builder.nix
     ./seedstral-reporter.nix
     ./spark.nix
-    ./sparkles.nix
+    # ./sparkles.nix
     ./transmission.nix
   ];
 
