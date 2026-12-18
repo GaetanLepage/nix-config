@@ -12,7 +12,7 @@
     enable = true;
 
     settings = {
-      model = lib.mkDefault "mistral/mistral-large-latest";
+      model = lib.mkDefault "mistral/mistral-5-flash";
 
       # nemochonk (vLLM) on spark, through its public endpoint on the vps so that it also works
       # off wireguard. See `modules/hosts/spark/_nixos/nemochonk.nix` and
