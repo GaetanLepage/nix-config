@@ -70,11 +70,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1796500256,
-        "narHash": "sha256-4FDgrq875Qt+qZ6q/yA2CwT2cG+02f3G1KtG8KFa/BQ=",
+        "lastModified": 1797587785,
+        "narHash": "sha256-pIuY0mt5iQVkOG6GIzJVhpfVMWtgSJJJoiNfvdYXeRQ=",
         "owner": "nix-community",
         "repo": "colmena",
-        "rev": "75afae47e7effb1724f27cb4b71553be162536de",
+        "rev": "726d62dec974a561c313d5410fb16daea23b77ad",
         "type": "github"
       },
       "original": {
@@ -625,11 +625,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1797519406,
-        "narHash": "sha256-L0YfxUDBdMiMiwbNkriQnwIbqGy5YPIiAhqIkBKF9h8=",
+        "lastModified": 1797561025,
+        "narHash": "sha256-e1Z5O0mezYX2BiEq2+br7IpE68xMt/YXxYKbILGanmA=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "244f9b0dc61a2c6f0b51797045bbe860f5b50e2b",
+        "rev": "15eb2a0a32d15796271f61b2d325fd1309bed3e5",
         "type": "github"
       },
       "original": {
@@ -808,11 +808,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797525684,
-        "narHash": "sha256-bkLGM5uokDeqNF0XkvSMFMIEals851Ou2ClVwUSX19s=",
+        "lastModified": 1797559648,
+        "narHash": "sha256-5VYWXrKqBCWzfJqr5hqoTwTTLeYdcRuM9hhUkILzPvY=",
         "owner": "devteapot",
         "repo": "Sparkles",
-        "rev": "4981e61dc95024a9242556dd8f31dc71a237c922",
+        "rev": "337fff1bc26fbdc51a8f4d1538df622fb054280c",
         "type": "github"
       },
       "original": {
