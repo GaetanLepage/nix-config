@@ -1,25 +1,49 @@
-{ lib, ... }:
+{ config, lib, ... }:
 {
+  # The raw `VLLM_API_KEY` of nemochonk on spark (same value as its
+  # `modules/hosts/spark/_nixos/nemochonk-env.age`).
+  age.secrets.nemochonk-api-key.rekeyFile = ./nemochonk-api-key.age;
+
+  # opencode reads it with `{env:...}`: `{file:...}` would not expand the `$XDG_RUNTIME_DIR` in
+  # the secret's path.
+  home.sessionVariables.NEMOCHONK_API_KEY = "$(cat ${config.age.secrets.nemochonk-api-key.path})";
+
   programs.opencode = {
     enable = true;
 
     settings = {
       model = lib.mkDefault "mistral/mistral-large-latest";
 
-      # llama-server on spark, reached over wireguard.
-      # See `modules/hosts/spark/_nixos/llama-cpp.nix`.
+      # nemochonk (vLLM) on spark, through its public endpoint on the vps so that it also works
+      # off wireguard. See `modules/hosts/spark/_nixos/nemochonk.nix` and
+      # `modules/hosts/vps/_nixos/llm-api.nix`.
       provider.spark = {
         npm = "@ai-sdk/openai-compatible";
-        name = "spark (llama.cpp)";
+        name = "spark (NemoChonk)";
 
-        options.baseURL = "http://10.10.10.9:8080/v1";
+        options = {
+          baseURL = "https://llm.glepage.com/v1";
+          apiKey = "{env:NEMOCHONK_API_KEY}";
+        };
 
-        # Keys have to match the `id` served by /v1/models, which llama-server
-        # takes from its `--alias`.
-        models."laguna-s-2.1" = {
-          name = "laguna-s-2.1";
+        # Keys have to match the `id` served by /v1/models, which vLLM takes from its
+        # `--served-model-name`.
+        models."mistralai/NemoChonk-Nano-95B-A7B-Preview" = {
+          name = "NemoChonk Nano";
+          # Served with vLLM's mistral reasoning and tool-call parsers.
+          reasoning = true;
+          tool_call = true;
+          attachment = true;
+          modalities = {
+            input = [
+              "text"
+              "image"
+            ];
+            output = [ "text" ];
+          };
           limit = {
-            context = 262144;
+            # vLLM's `--max-model-len`, shared by the prompt and the output.
+            context = 131072;
             output = 32768;
           };
         };
