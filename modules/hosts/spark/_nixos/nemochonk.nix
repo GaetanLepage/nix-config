@@ -37,12 +37,22 @@ in
     host = "10.10.10.9";
     port = 8001;
 
-    # `VLLM_API_KEY=...`: vLLM then requires `Authorization: Bearer <key>` on `/v1/*`.
-    # It takes a single key, shared by open-webui and the clients of `llm.glepage.com`.
-    environmentFile = config.age.secrets.nemochonk-env.path;
+    # vLLM then requires `Authorization: Bearer <key>` on `/v1/*`, with any of the keys in
+    # `nemochonk-api-keys.age`, a YAML file read through `--config`:
+    #
+    #   api-key:
+    #     - <key>  # gaetan: opencode, open-webui
+    #     - <key>  # alice
+    #
+    # `VLLM_API_KEY` only takes one key, and `--api-key` on the command line would put the keys
+    # in the nix store. An empty list disables authentication altogether.
+    extraArgs = [
+      "--config"
+      "/run/credentials/nemochonk.service/api-keys.yaml"
+    ];
   };
 
-  age.secrets.nemochonk-env.rekeyFile = ./nemochonk-env.age;
+  age.secrets.nemochonk-api-keys.rekeyFile = ./nemochonk-api-keys.age;
 
   networking.firewall.interfaces.wg0.allowedTCPPorts = lib.mkIf cfg.enable [
     cfg.port
@@ -52,5 +62,11 @@ in
   systemd.services.nemochonk = lib.mkIf cfg.enable {
     wants = [ "wireguard-wg0.service" ];
     after = [ "wireguard-wg0.service" ];
+
+    # The unit runs with `DynamicUser`, so it cannot read the root-owned agenix secret directly.
+    # vLLM requires the `.yaml` extension.
+    serviceConfig.LoadCredential = [
+      "api-keys.yaml:${config.age.secrets.nemochonk-api-keys.path}"
+    ];
   };
 }
