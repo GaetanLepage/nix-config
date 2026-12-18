@@ -527,11 +527,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797592630,
-        "narHash": "sha256-Ne55aDFhiCA+3JxrjHhUSFnWKg6McwtVnG2/2bSRyjQ=",
+        "lastModified": 1797604791,
+        "narHash": "sha256-Wv05w/LRr2RoPTZBZwcvp1ALOtkGUSBfaymVGDniKBY=",
         "owner": "GaetanLepage",
         "repo": "nemochonk.nix",
-        "rev": "49bda4ef74ae04f9f9c484e86ca5a392e32038c3",
+        "rev": "c9e72ce7acf3e85877993f19633030bbc5a60e11",
         "type": "github"
       },
       "original": {

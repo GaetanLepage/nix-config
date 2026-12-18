@@ -1,13 +1,13 @@
 {
-  # Public OpenAI-compatible endpoint for llama-server on spark, reached over wireguard.
-  # Authentication is done by llama-server itself (API keys), see
-  # `modules/hosts/spark/_nixos/llama-cpp.nix`.
+  # Public OpenAI-compatible endpoint for nemochonk (vLLM) on spark, reached over wireguard.
+  # Authentication is done by vLLM itself (`VLLM_API_KEY`), see
+  # `modules/hosts/spark/_nixos/nemochonk.nix`.
   #
-  # Only `/v1/*` is forwarded: llama-server also serves a web UI and a few other routes
-  # (`/health`, `/props`, ...) that do not require a key.
+  # Only `/v1/*` is forwarded: vLLM only checks the key on `/v1` (and a few other prefixes), and
+  # also serves routes such as `/metrics`, `/health` and `/tokenize` without one.
   services.caddy.virtualHosts."llm.glepage.com".extraConfig = ''
     handle /v1/* {
-        reverse_proxy 10.10.10.9:8080
+        reverse_proxy 10.10.10.9:8001
     }
 
     handle {
