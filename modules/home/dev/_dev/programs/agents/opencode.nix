@@ -6,7 +6,7 @@
 
   # opencode reads it with `{env:...}`: `{file:...}` would not expand the `$XDG_RUNTIME_DIR` in
   # the secret's path.
-  home.sessionVariables.NEMOCHONK_API_KEY = "$(cat ${config.age.secrets.nemochonk-api-key.path})";
+  home.sessionVariables.NEMOCHONK_API_KEY = "$(cat ${config.age.secrets.nemochonk-api-key.path} 2>/dev/null || true)";
 
   programs.opencode = {
     enable = true;
