@@ -28,7 +28,16 @@ in
               modules = [
                 config.flake.modules.homeManager.core
                 (
-                  { pkgs, config, ... }:
+                  {
+                    pkgs,
+                    config,
+                    lib,
+                    ...
+                  }:
+                  let
+                    pqIdentity = "${config.xdg.configHome}/agenix/identity-pq.key";
+                    ageKeygen = lib.getExe' pkgs.age "age-keygen";
+                  in
                   {
                     home.homeDirectory =
                       let
@@ -45,7 +54,30 @@ in
 
                     nix.package = pkgs.nix;
 
-                    age.identityPaths = [ "${config.home.homeDirectory}/.ssh/agenix" ];
+                    # TRANSITION: keep the SSH identity until `age.rekey.hostPubkey` points to the
+                    # post-quantum identity below.
+                    # Missing identity files are skipped by agenix.
+                    age.identityPaths = [
+                      pqIdentity
+                      "${config.home.homeDirectory}/.ssh/agenix"
+                    ];
+
+                    # Post-quantum (hybrid ML-KEM-768 + X25519) age identity, generated if missing.
+                    # Its public part is written next to it, to be committed as `age.rekey.hostPubkey`.
+                    home.activation.agenixPqIdentity = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+                      if [ -z "''${DRY_RUN:-}" ]; then
+                        if [ ! -s ${pqIdentity} ]; then
+                          echo "[agenix] generating post-quantum identity ${pqIdentity}"
+                          mkdir -p "$(dirname ${pqIdentity})"
+                          rm -f ${pqIdentity}.tmp
+                          (umask 077 && ${ageKeygen} -pq -o ${pqIdentity}.tmp 2>/dev/null) \
+                            && mv -f ${pqIdentity}.tmp ${pqIdentity}
+                        fi
+                        if [ -s ${pqIdentity} ]; then
+                          ${ageKeygen} -y ${pqIdentity} > ${pqIdentity}.pub
+                        fi
+                      fi
+                    '';
                   }
                 )
               ];
