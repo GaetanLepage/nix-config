@@ -19,6 +19,13 @@
         format = "[$symbol$state]($style) ";
         symbol = "❄️";
       };
+
+      # Avoid gitoxide and untracked-file scans, which are slow in large repositories.
+      # https://github.com/starship/starship/issues/6519
+      git_status = {
+        use_git_executable = true;
+        untracked = "";
+      };
     };
   };
 }
