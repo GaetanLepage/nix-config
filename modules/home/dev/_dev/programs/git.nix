@@ -40,6 +40,7 @@
         git = {
           fetchAll = false;
         };
+        update.method = "never";
       };
     };
   };
