@@ -10,7 +10,6 @@
     ]
     ++ (with config.flake.modules.nixos; [
       dev
-      seedstral-reporter
     ]);
 
     homeManagerModules = with config.flake.modules.homeManager; [
