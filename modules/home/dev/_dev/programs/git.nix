@@ -29,6 +29,7 @@
       enable = true;
       settings = {
         gui = {
+          showDivergenceFromBaseBranch = "none";
           theme = {
             activeBorderColor = [
               "blue"
@@ -39,6 +40,12 @@
         };
         git = {
           fetchAll = false;
+          localBranchSortOrder = "alphabetical";
+          remoteBranchSortOrder = "alphabetical";
+          log = {
+            showWholeGraph = false;
+            wholeGraphBranches = "upstream";
+          };
         };
         update.method = "never";
       };
