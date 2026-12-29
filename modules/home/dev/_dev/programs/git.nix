@@ -29,6 +29,7 @@
       enable = true;
       settings = {
         gui = {
+          separateStagedAndUnstagedFiles = false;
           showDivergenceFromBaseBranch = "none";
           theme = {
             activeBorderColor = [
@@ -47,7 +48,10 @@
             wholeGraphBranches = "upstream";
           };
         };
-        update.method = "never";
+        update = {
+          method = "never";
+          days = 0;
+        };
       };
     };
   };
